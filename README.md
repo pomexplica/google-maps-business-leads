@@ -128,3 +128,7 @@ Searches that fail (Google refusing, nothing found with the filters) come as a r
 - A run has about 80 seconds per search; on big scans with e-mails on, the places whose website was not visited in time come with `contactsStatus: "not_checked"` and are not charged for contacts.
 - Since December 2025 Google shows the full review list only to logged-in users; without login each place page gives the 5 most relevant reviews, which is what `maxReviews` delivers today.
 - Websites that are down or refuse visitors come with `contactsStatus: "site_unreachable"` and are not charged for contacts.
+
+## Support, feedback and requests
+
+Questions, bug reports, complaints, feature requests, or an idea for a new tool? Email us at **pomexplica+support@gmail.com**, in any language. We read our inbox every day and answer every message. Suggestions and feedback of every kind are welcome: tell us what you need and we will look into it.
