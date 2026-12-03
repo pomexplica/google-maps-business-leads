@@ -126,7 +126,7 @@ Searches that fail (Google refusing, nothing found with the filters) come as a r
 
 - Google Maps lists about 200 places per search. For more, use `scanArea` with a point, or split by neighborhood.
 - A run has about 80 seconds per search; on big scans with e-mails on, the places whose website was not visited in time come with `contactsStatus: "not_checked"` and are not charged for contacts.
-- Since December 2025 Google shows the full review list only to logged-in users; without login each place page gives the 5 most relevant reviews, which is what `maxReviews` delivers today.
+- Each place page gives the 5 most relevant reviews, which is what `maxReviews` delivers today.
 - Websites that are down or refuse visitors come with `contactsStatus: "site_unreachable"` and are not charged for contacts.
 
 ## Support, feedback and requests
